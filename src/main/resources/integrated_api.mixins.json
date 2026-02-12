@@ -1,0 +1,45 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "primalcat.integrated_api.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "blocks.StructureBlockUnlimit",
+    "blocks.UpdateStructureBlockUnlimit",
+    "command.LocateCommandMixin",
+    "command.PlaceCommandUnlimit",
+    "entities.HangingEntityMixin",
+    "entities.MerchantOfferAccessor",
+    "entities.ShulkerEntityInvoker",
+    "features.DungeonFeatureAccessor",
+    "features.NoGeodesInStructuresMixin",
+    "items.MapItemAccessor",
+    "resources.LootContextAccessor",
+    "resources.NamespaceResourceManagerAccessor",
+    "resources.ReloadableResourceManagerImplAccessor",
+    "structures.BeardifierAccessor",
+    "structures.BeardifierMixin",
+    "structures.JigsawJunctionAccessor",
+    "structures.JigsawPlacementUnlimit",
+    "structures.ListPoolElementAccessor",
+    "structures.PoolElementStructurePieceAccessor",
+    "structures.SinglePoolElementAccessor",
+    "structures.StructurePieceAccessor",
+    "structures.StructurePoolAccessor",
+    "structures.StructurePoolMixin",
+    "structures.StructureProcessorAccessor",
+    "structures.StructureTemplateManagerAccessor",
+    "structures.StructureTemplateMixin",
+    "structures.TemplateAccessor"
+  ],
+  "client": [
+    "blocks.StructureBlockRenderMixin",
+    "blocks.StructureBlockScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

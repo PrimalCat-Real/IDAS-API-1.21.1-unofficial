@@ -1,0 +1,5 @@
+{
+  "itemGroup.integrated_api": "Example Mod Tab",
+  "block.integrated_api.example_block": "Example Block",
+  "item.integrated_api.example_item": "Example Item"
+}
